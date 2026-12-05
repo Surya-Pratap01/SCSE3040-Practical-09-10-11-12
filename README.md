@@ -28,22 +28,20 @@ SCSE3040-Practical-09-10-11-12/
 │
 ├── MLOPS P09 LAB9/
 │   └── MLOPS P09 LAB9/
-│       ├── P09_S24CSEU1874.ipynb
-│       └── Supporting Files
+│       └── P09_S24CSEU1873.ipynb
 │
 ├── MLOPS P10 LAB 10/
 │   └── MLOPS P10 LAB 10/
-│       ├── P10_S24CSEU1874.ipynb
-│       └── Supporting Files
+│       └── P10_S24CSEU1873.ipynb
 │
 ├── MLOPS P11 LAB 11/
 │   └── MLOPS P11 LAB 11/
-│       ├── P11_S24CSEU1874.ipynb
+│       ├── P11_S24CSEU1873.ipynb
 │       └── work/
 │
 └── MLOPS P12 LAB12/
     └── MLOPS P12 LAB12/
-        ├── P12_S24CSEU1874.ipynb
+        ├── P12_S24CSEU1873.ipynb
         └── work/
 ```
 
@@ -51,10 +49,10 @@ SCSE3040-Practical-09-10-11-12/
 
 | Practical | Folder | Notebook |
 |---|---|---|
-| Practical 09 | MLOPS P09 LAB9 | P09_S24CSEU1874.ipynb |
-| Practical 10 | MLOPS P10 LAB 10 | P10_S24CSEU1874.ipynb |
-| Practical 11 | MLOPS P11 LAB 11 | P11_S24CSEU1874.ipynb |
-| Practical 12 | MLOPS P12 LAB12 | P12_S24CSEU1874.ipynb |
+| Practical 09 | MLOPS P09 LAB9 | P09_S24CSEU1873.ipynb |
+| Practical 10 | MLOPS P10 LAB 10 | P10_S24CSEU1873.ipynb |
+| Practical 11 | MLOPS P11 LAB 11 | P11_S24CSEU1873.ipynb |
+| Practical 12 | MLOPS P12 LAB12 | P12_S24CSEU1873.ipynb |
 
 ## Technologies & Tools
 
